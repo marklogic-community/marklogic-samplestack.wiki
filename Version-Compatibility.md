@@ -3,7 +3,7 @@
 ### Tested Compatibility:
 MarkLogic QA team has tested the following versions as of April 2015
 
- | RHEL 6.4 | Win 7 (64 Bit) | Mac 10.8
+x | RHEL 6.4 | Win 7 (64 Bit) | Mac 10.8
 ------------ | -------- | -------------- | --------
 node | v0.10.33 | v0.10.33 | v0.10.33
 npm | 2.1.11 | 2.1.11 | 2.1.11
